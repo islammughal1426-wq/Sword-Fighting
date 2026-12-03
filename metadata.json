@@ -1,0 +1,6 @@
+{
+  "name": "Ironbound",
+  "description": "Armory, real-time 3D loadout inspection, and tactical arena hub for Ironbound.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
